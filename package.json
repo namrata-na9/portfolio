@@ -1,0 +1,30 @@
+{
+  "name": "portfolio-v2",
+  "version": "1.0.0",
+  "description": "\"My portfolio\"",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:pages": "npm run build -- --base /portfolio/ && cp dist/index.html dist/404.html",
+    "deploy": "git subtree push --prefix dist origin gh-pages"
+  },
+  "author": "Namrata Nag",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.4"
+  }
+}

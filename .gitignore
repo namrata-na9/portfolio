@@ -1,0 +1,30 @@
+# Dependencies (recreated by `npm install`)
+node_modules/
+
+# Build output: dist/ is committed on purpose (minified build).
+dist-ssr/
+*.tsbuildinfo
+
+# Tool caches
+.vite/
+.turbo/
+.eslintcache
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Secrets: never commit these. .env.example (with fake values) is fine.
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
