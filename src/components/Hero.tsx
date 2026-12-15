@@ -16,13 +16,13 @@ export function Hero() {
         <h1 className="font-display text-5xl font-bold tracking-tight md:text-7xl">
           <Typewriter segments={HEADLINE} />
         </h1>
-        <p className="max-w-xl text-lg leading-relaxed text-muted">
+        {/* <p className="max-w-xl text-lg leading-relaxed text-muted">
           I'm {site.name}, a {site.role}. I'm building my own game engine, text editor and in-browser AI, and using
           them on this site.
-        </p>
+        </p> */}
         <div className="flex flex-wrap gap-3">
           <Link
-            to="/#libraries"
+            to="/#work"
             className="flex h-12 items-center rounded-lg bg-accent px-6 font-semibold text-on-accent hover:opacity-90"
           >
             See what I'm building

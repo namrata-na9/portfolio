@@ -11,20 +11,12 @@ export function Home() {
   useTitle();
   return (
     <>
-    {/* <div className="border-2 w-[480px] aspect-square border-black rounded-full " >
-      <div className="border-2 aspect-square border-black m-2 rounded-full" >
-        <div className="border-2 aspect-square border-black m-2 rounded-full">
-
-        </div>
-      </div>
-    </div> */}
-     
-       <Hero />
+      <Hero />
       <About />
-      <Libraries />
-      <Lab />
+      {/* <Libraries /> */}
+      {/* <Lab /> */}
       <Work />
-      <Writing />
+      {/* <Writing /> */}
       <Contact /> 
     </>
   );

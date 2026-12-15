@@ -4,10 +4,10 @@ import { ThemeSwitcher } from "./ThemeSwitcher";
 
 const LINKS = [
   { to: "/#about", label: "About" },
-  { to: "/#libraries", label: "Libraries" },
-  { to: "/#lab", label: "Lab" },
+  // { to: "/#libraries", label: "Libraries" },
+  // { to: "/#lab", label: "Lab" },
   { to: "/#work", label: "Work" },
-  { to: "/blog", label: "Writing" },
+  // { to: "/blog", label: "Writing" },
   { to: "/#contact", label: "Contact" },
 ];
 

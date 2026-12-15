@@ -49,3 +49,59 @@ export function Typewriter({ segments }: { segments: readonly Segment[] }) {
     </>
   );
 }
+
+// import { useEffect, useState } from "react";
+
+// interface ITypeWriter {
+//    segments : Segment[]
+// }
+
+// interface Segment {
+//     text : string;
+//     className?: string;
+//     length?: number;
+// }
+
+// export const Typewriter = (props: ITypeWriter)=>{
+//     const {segments} = props;
+//     let [count,setCount] = useState(0);
+//     const fullText = segments.map((s) => s.text).join("");
+//     const total = fullText.length;
+
+//     useEffect(()=>{
+//       console.log("count",count)
+//         if (count >= total)return;
+//         let timer = setTimeout(()=>{
+//             console.log("timeout")
+//             setCount(count+1)
+//         }, 500);
+
+//         return ()=> clearTimeout(timer);
+
+//     },[count])
+   
+//     let start = 0;
+//     return <div>
+//         {segments.map(segment => {
+            
+//             let typed = Math.min(Math.max(count-start,0), segment.text.length);
+//             start = start + typed;
+//             let visible_text = segment.text.slice(0,typed);
+//             let invisible_text = segment.text.slice(typed)
+//             let showCirsor = count === 0|| (count - start) === 0; 
+//             console.log(visible_text)
+//             return <span className={segment.className || ""}>
+//                 <span>
+//                     <span>{visible_text}</span>
+//                    <span className="relative">
+//                   {showCirsor && <span className="absolute top-[0.1em] left-[0.06em] h-[0.95em] w-[0.08em] animate-caret bg-accent motion-reduce:animate-none" />}
+//                  </span>
+//                 </span>
+//                 <span className="invisible">{invisible_text}</span>
+//                 </span>
+//         })}
+//     </div>
+
+// }
+
+

@@ -4,7 +4,7 @@ export const THEMES = [
   { id: "nebula", label: "Nebula" },
 ] as const;
 
-export type ThemeChoice = (typeof THEMES)[number]["id"] | "system";
+export type ThemeChoice = (typeof THEMES)[number]["id"] | "void";
 
 // The inline script in index.html uses the same key, to set the theme before first paint.
 const KEY = "theme";
@@ -13,15 +13,14 @@ const prefersLight = window.matchMedia("(prefers-color-scheme: light)");
 export function getSavedTheme(): ThemeChoice {
   try {
     const saved = localStorage.getItem(KEY);
-    return THEMES.find((t) => t.id === saved)?.id ?? "system";
+    return THEMES.find((t) => t.id === saved)?.id ?? "void";
   } catch {
-    return "system";
+    return "void";
   }
 }
 
 export function applyTheme(choice: ThemeChoice) {
-  document.documentElement.dataset.theme =
-    choice === "system" ? (prefersLight.matches ? "paper" : "void") : choice;
+  document.documentElement.dataset.theme = choice;
 }
 
 export function saveTheme(choice: ThemeChoice) {
