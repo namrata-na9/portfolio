@@ -1,0 +1,1 @@
+import{a as e,n as t,r as n}from"./index-Dmyv26hh.js";var r=e();function i(){return t(`Writing`),(0,r.jsxs)(`div`,{className:`container-page flex flex-col gap-8 py-16 md:py-24`,children:[(0,r.jsx)(`h1`,{className:`font-display text-4xl font-bold tracking-tight md:text-6xl`,children:`Writing`}),(0,r.jsx)(n,{})]})}export{i as BlogList};
